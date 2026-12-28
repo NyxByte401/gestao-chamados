@@ -1,0 +1,17 @@
+# Dependências
+node_modules/
+
+# Banco de dados local (não expor dados de teste)
+*.db
+*.sqlite
+*.sqlite3
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Logs e arquivos do sistema/editor
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
